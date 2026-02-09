@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <center>
+        <h1>HTML FORMS</h1>
+    </center>
+
+    <!-- 
+        <form >
+
+            attribute action="" post=""
+
+            labeltag => paried tag attribute  => for
+
+            <input>feild => single tag
+
+            type
+            placeholder
+            minlength, maxlength
+            requried
+            autofocus 
+            size="20"
+            
+            inputfield types
+
+            text
+            password
+            email
+            number
+            
+      
+            range
+            search
+            localtime and date
+            submit
+            reset
+            radio
+            checkbox
+            select
+            texarea
+            file
+            legendTag
+            color
+            
+
+
+
+
+
+
+
+
+        </form>
+
+
+     -->
+
+    <fieldset>
+        <legend>
+            <h1>FormRegistration</h1>
+        </legend>
+        <form action="https://www.youtube.com">
+            <!-- name -->
+            <label for="user">UserName:</label>
+            <input type="text" id="user" minlength="5" maxlength="8" placeholder="EnterName" required>
+            <br>
+            <br>
+            <!-- password -->
+            <label for="password">Password:</label>
+            <input type="password" id="password" placeholder="EnterPassward" required>
+            <br>
+            <br>
+            <!-- email -->
+            <label for="email">Email:</label>
+            <input type="email" id="email" placeholder="Enter@email" required>
+
+
+            <br><br>
+            <!-- userProlifeName -->
+
+
+
+
+
+
+            <br><br>
+            <!-- MobileNumber -->
+
+            <label for="">Number:</label>
+            <input type="number" min="0" max="10" size="50">
+            <br>
+            <br>
+
+            <!-- range -->
+
+            <label for="">Range:</label>
+            <input type="range">
+
+            <br>
+            <br>
+
+            <label for="">Search data</label>
+            <input type="search">
+
+
+            <br><br>
+
+            <label for="">TIme</label>
+            <input type="time" name="" id="">
+
+            <label for="">Month</label>
+            <input type="month" name="" id="">
+
+            <label for="">date</label>
+            <input type="date" name="" id="">
+
+            <!-- localtime -->
+
+            <br><br>
+            <label for=""> : localDateTime</label>
+            <input type="datetime-local">
+
+            <br><br>
+
+            <!-- file -->
+
+            <input type="file">
+
+            <br><br>
+
+            <!-- reset -->
+
+
+
+
+            <label for="">Reset</label>
+            <input type="reset">
+            <br><br>
+
+            <!-- radio -->
+
+            <label for="">Gender : </label>
+
+            <label for="">Male</label>
+            <input type="radio" name="Gender" value="male">
+
+
+            <label for="">FeMale</label>
+            <input type="radio" name="Gender" value="feMale">
+
+
+            <label for="">others</label>
+            <input type="radio" name="Gender" value="others">
+
+            <br><br>
+            <input type="submit">
+
+            <br><br>
+            <!-- checkbox -->
+            <label for="">Courses</label>
+
+            <span>html:</span>
+            <input type="checkbox">
+
+            <span>css:</span>
+            <input type="checkbox">
+
+            <span>javascript:</span>
+            <input type="checkbox">
+
+            <span>react:</span>
+            <input type="checkbox">
+
+            <!-- dropDownmeanu -->
+            <br><br>
+            <select name="" id="">
+                <option value="ForntEnd">ForntEnd</option>
+                <option value="HTml">HTml</option>
+                <option value="css">css</option>
+                <option value="javascript">javascript</option>
+                <option value="react">react</option>
+            </select>
+
+            <br><br>
+
+            <h2>FeedBackform</h2>
+
+            <textarea name="" id="" cols="30" rows="10">
+
+         Feedback
+        </textarea>
+            <!-- <button>Submit</button> -->
+        </form>
+    </fieldset>
+    <input type="color" id="color">
+</body>
+
+<!-- <script>
+    let color = document.getElementById('color')
+
+    color.addEventListener('input',()=>{
+        document.body.style.backgroundColor = color.value
+    })
+</script> -->
+
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML</title>
+</head>
+<body>
+<center>
+    <h1>HTML TAGS</h1>
+</center>
+    <!-- 
+        iframe
+            src=
+            frameborder
+            height
+            width
+            parent
+            top
+
+        geolocation
+        svg
+        marquee
+    -->
+
+    <!-- <iframe src="https://www.achieversit.com" frameborder="5" height="400px" width="400px"></iframe> -->
+
+
+    <!-- <h2>THis is index</h2>
+    <iframe src="./iframe1.html" height="500px" width="500px" frameborder="50"></iframe>
+ -->
+
+
+ <!-- <h2 id="text"></h2>
+<button id="btn" onclick="mapD()">Click to view u r currnet location</button>
+<div id="container"> -->
+
+</div>
+
+
+<!-- <script>
+    let text = document.getElementById('text')
+    let btn = document.getElementById('btn')
+    let map = document.getElementById('container')
+
+    function mapD() {
+        if (navigator.geolocation) {
+            navigator.geolocation.getCurrentPosition(showMap)
+        } else {
+            text.innerHTML = "Not Found"
+        }
+    }
+
+    function showMap(navigate) {
+        let lati = navigate.coords.latitude;
+        let longi = navigate.coords.longitude;
+
+        text.innerHTML = `latitude : ${lati} longitude : ${longi}`
+        map.innerHTML= `
+        
+        <iframe 
+        src="https://www.google.com/maps?q=${lati},${longi}&output=embed" 
+        frameborder="50px" 
+        height="500px" 
+        width="500px">
+        </iframe>      
+        `
+    } -->
+
+<!-- </script> -->
+
+<!-- svg -->
+
+<!-- <svg viewbox="0,0,120,60">
+<circle  cx="10" cy="10" r="10" fill="red"/>
+
+<rect x="10" y="10" height="100px" width="100px" fill=""/>
+</svg>
+-->
+
+<!-- marquee -->
+
+<!--
+     behaviour
+        slide
+        scroll
+        alternate
+    direction
+    right
+    left
+    up
+    down
+-->
+
+<!-- <marquee behavior="alternate" width="200px" height="200px" direction="left">This is Html5 dynamic tag</marquee> -->
+
+
+
+
+</body>
+</html>
